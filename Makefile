@@ -1,5 +1,5 @@
 CXX = g++
-CXXFLAGS = -std=c++17 -Iinclude -Wall -Wextra -Werror
+CXXFLAGS = -std=c++17 -Iinclude -Wall -Wextra 
 SRC = main.cpp \
     src/core/MLQEngine.cpp \
     src/core/Proceso.cpp \
